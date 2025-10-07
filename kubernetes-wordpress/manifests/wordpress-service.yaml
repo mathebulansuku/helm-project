@@ -1,0 +1,12 @@
+kubernetes-wordpress
+├── manifests
+│   ├── wordpress-deployment.yaml
+│   ├── wordpress-service.yaml
+│   ├── mysql-deployment.yaml
+│   ├── mysql-service.yaml
+│   ├── wordpress-pvc.yaml
+│   ├── mysql-pvc.yaml
+│   ├── secrets.yaml
+│   └── ingress.yaml
+├── .env
+└── README.md
